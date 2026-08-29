@@ -1,0 +1,2 @@
+MCP classic token verification OK
+timestamp: 2026-08-29
